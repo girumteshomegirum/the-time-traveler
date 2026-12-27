@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600&display=swap");
+
+:root {
+  --parchment: #f5ecd7;
+  --card: #fffaf0;
+  --brown: #3b2a1a;
+  --gold: #d4af37;
+  --shadow: rgba(59, 42, 26, 0.35);
+}
+
+body {
+  margin: 0;
+  background-color: var(--parchment);
+  color: var(--brown);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
