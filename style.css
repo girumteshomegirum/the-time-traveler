@@ -35,3 +35,30 @@ a {
   color: var(--brown);}
 hr {
   display: none;}
+  nav {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.75rem;
+  background-color: var(--gold);
+}
+
+nav a {
+  padding: 0.25rem 1rem;
+  border-radius: 0.25rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+nav a:hover, nav a:focus {
+  background-color: var(--card);
+}
+
+nav a:focus {
+  outline: 0.2rem solid var(--brown);
+}
