@@ -143,3 +143,18 @@ input[type="reset"] {
 input:focus, select:focus, textarea:focus {
   outline: 0.2rem solid var(--gold);
 }
+@media (min-width: 40rem) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 60rem) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
