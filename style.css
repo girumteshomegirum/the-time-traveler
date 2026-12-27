@@ -113,3 +113,33 @@ th, td {
 th {
   background-color: var(--gold);
 }
+form {
+  max-width: 30rem;
+}
+
+input, select, textarea {
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 0.6rem;
+  border: 0.125rem solid var(--brown);
+  border-radius: 0.25rem;
+  background-color: var(--card);
+  color: var(--brown);
+  font: inherit;
+}
+
+input:not([type="submit"]):not([type="reset"]),
+select,
+textarea {
+  width: 100%;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  background-color: var(--gold);
+  cursor: pointer;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 0.2rem solid var(--gold);
+}
