@@ -16,3 +16,22 @@ body {
   font-size: 1rem;
   line-height: 1.6;
 }
+h1, h2, h3 {
+  font-family: "Cinzel", Georgia, serif;}
+h1 {
+  font-size: 2rem;}
+h2 {
+  font-size: 1.5rem;}
+header, footer {
+  background-color: var(--brown);
+  color: var(--parchment);
+  text-align: center;
+  padding: 1rem;}
+header h1 {
+  color: var(--gold);}
+footer a{
+  color: var(--gold);}
+a {
+  color: var(--brown);}
+hr {
+  display: none;}
